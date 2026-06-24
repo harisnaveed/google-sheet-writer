@@ -1,0 +1,15 @@
+# Ignore everything by default
+*
+
+# Keep folders visible so Git can find allowed files
+!*/
+
+# Ignore Composer dependencies completely
+vendor/
+
+# Upload only these project files
+!composer.json
+!index.php
+!Google_Sheets_Service_Account_Guide.pdf
+!README.md
+!.gitignore
