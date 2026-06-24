@@ -1,7 +1,5 @@
 # Google Sheet Writer
 
-Suggested GitHub repository name: `google-sheet-writer-php`
-
 ## Description
 
 Google Sheet Writer is a small PHP project that connects to Google Sheets with a Google Cloud service account and writes data into a spreadsheet. The current `index.php` script uses the Google API PHP Client to:
